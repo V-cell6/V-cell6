@@ -1,19 +1,29 @@
-# 💫 About Me:
-<br>- 👋 Hey there, curious mind! I'm on a mission to unravel the intricacies of Agentic AI, LLMs, MLOps, basically all things Data Science. <br>- 🔍 Currently, I'm diving deep into the inner workings of transformers—because understanding their magic is half the fun! If you’re as fascinated by AI as I am, let’s build something extraordinary together.<br><br>- ✍️ Oh, and fun fact: I moonlight as a writer! I pen down my thoughts on AI and Data Science over at [Medium](https://medium.com/@vedant6). Feel free to give it a read, a follow, and leave down your thoughts!<br><br>- 📫 How to reach me?<br>-  email me at: vedantsha2003@gmail.com or go check out my linkedin : www.linkedin.com/in/vedant-sharma-1b240035a
+### Hi, I'm Vedant 👋
 
+Data scientist based in **Melbourne**, studying a **Master of Data Science at the University of Melbourne** (2026–2027). **AWS Certified Solutions Architect – Associate.**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/vedant-sharma-1b240035a) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@vedant6) 
+I'm interested in **energy markets** and in ML systems that support real decisions, not just predictions.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat&logo=r&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=flat&logo=scala&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=flat&logo=apachespark&logoColor=black) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=flat&logo=apachekafka) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=flat&logo=apachehadoop&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=Apache%20Airflow&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=flat&logo=jenkins&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=flat&logo=Amazon%20DynamoDB&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=flat&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-<!--![](https://github-readme-stats.vercel.app/api?username=V-cell6&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>-->
-![](https://github-readme-streak-stats.herokuapp.com/?user=V-cell6&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=V-cell6&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<!---
-V-cell6/V-cell6 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+#### Selected work
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Smart Research Planning & Summarisation Tool](https://github.com/V-cell6/smart-research-planning-summarization-tool) | Multi-step LangGraph research agent: plans, retrieves, summarises and writes a report, served via a LangServe API and traced in LangSmith | LangChain · LangGraph · FastAPI · Streamlit |
+| [Galaxy Image Colorizer](https://github.com/V-cell6/galaxy-image-colorizer) | Pix2Pix U-Net that colourises greyscale Galaxy Zoo images, plus a WGAN-GP that generates new galaxies; FastAPI backend with a Streamlit UI | PyTorch · FastAPI · Streamlit |
+| [Instacart Market Basket Insight](https://github.com/V-cell6/InstaCart-Product-and-Market-Basket-Insight) | Customer segmentation and product-association analysis on 3.4M grocery orders from 206K users | pandas · scikit-learn |
+
+#### Experience
+
+- **Data Science Intern, Officebanao** (Gurgaon, Jun–Nov 2025): built internal LLM-powered portals (ProcGPT, MEPProcGPT, Legal Tender App) and BOQ / purchase-order bill comparators with product-mapping logic
+- **Data Science & ML Summer Intern, 4i Apps** (Chennai, Jul–Aug 2024): forecasting models, feature engineering and tuning
+- **B.Tech, Computer Science, VIT Vellore** (2021–2025)
+
+#### Tools I use
+
+Python · pandas · scikit-learn · PyTorch · LangChain / LangGraph · FastAPI · Streamlit · AWS · Git
+
+---
+
+📫 [LinkedIn](https://www.linkedin.com/in/vedant-sharma-unimelb) · [Medium](https://medium.com/@vedant6) · vedantsha2003@gmail.com
